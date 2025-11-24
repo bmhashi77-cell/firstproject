@@ -1,0 +1,303 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.top_header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 60px;
+
+    background-color: #c4c4c4;
+}
+.left{
+    display: flex;
+
+    gap: 10px;
+
+}
+.left .box{
+    background: #dedede;
+    width: 30px;
+    height: 30px;
+}
+.center{
+    width: 80%;
+    /* background-color: blue; */
+}
+.center input{
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}
+.right{
+     display: flex;
+    
+    gap: 10px;
+
+}
+.right .box{
+    background: #dedede;
+    width: 30px;
+    height: 30px;
+
+}
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.3)), url(img/hero.jpg);
+    width: 100%;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    
+}
+.hero p{
+    background: linear-gradient(rgba(210, 210, 210, 0.4),rgba(255,255,255,0.5));
+    padding: 6px;
+    color: white;
+    width: 100%;
+}
+.hero .herosecond{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    align-content: center;
+    color:white ;
+    width: 100%;
+
+}
+.hero .herosecond h5{
+    font-size: 2.5em;
+    font-weight: 100;
+    padding-top: 20px;
+    margin-left: 40px;
+}
+.hero .herosecond i{
+    font-size: 25px;
+}
+.hero h1{
+    margin-top: 8%;
+    color: white;
+    font-size: 5em;
+    font-weight: 100;
+}
+.hero h1 i{
+    color: rgb(31, 96, 31);
+}
+.hero h2{
+    color: white;
+    font-size: 3em;
+    margin-top: 5%;
+    font-weight: 100;
+    margin-left: 8%;
+}
+.hero h3{
+    color: white;
+    font-size: 1.6em;
+    font-weight: 100;
+    margin-top: 30px;
+    margin-left: 8%;
+
+}.delivery{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 10%;
+    padding: 20px;
+}
+.delivery p{
+    background-color: #f8f8f8 ;
+    width: 18%;
+    padding: 20px;
+    text-align: center;
+    box-shadow: rgba(0,0,0,0.3);
+}
+.plants{
+    width: 100%;
+    height: 650px;
+
+    /* background-color: green; */
+}
+.plants .line{
+    width: 100%;
+    height: 300px;
+    /* background-color: aqua; */
+    margin-top: 3%;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+.plants .line .box{
+    width: 20%;
+    height: 300px;
+    background-color: #e3e3e3;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.plants .line .box img{
+    width: 60%;
+    height: 200px;
+}
+.plants .line .box h1{
+    font-size: 1.6em;
+}
+.plants .line .box h3{
+    font-size: 18px;
+    color: #bfbfbf;
+}
+.plants .line .box .box_bottom{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 20px;
+    align-items: center;
+
+}
+.plants .line .box .box_bottom h1{
+
+}
+.plants .line .box .box_bottom Button{
+    padding: 5px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4a9c80;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+.plants .line .box .box_bottom i{
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    align-content: center;
+    border-radius: 50%;
+    text-align: center;
+
+}
+.populars{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+   
+    
+    margin-top: 5%;
+}
+.populars h1{
+    background-color: #4a9c80;
+    font-size: 3em;
+     padding: 15px;
+     text-align: center;
+     align-content: center;
+     align-items: center;
+     border-radius: 15px;
+     color: white;
+
+}
+.populars h2{
+    font-size: 40px;
+    text-align: left;
+    font-weight: 600;
+}
+.features{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    /* background-color: blue; */
+    gap: 2%;
+    margin-top: 5%;
+}
+.features .feature{
+    width: 35%;
+    height: 400px;
+}
+.features .feature img{
+    width: 100%;
+}
+.features .feature h2{
+    font-size: 1.7em;
+    padding-top: 10px;
+}
+.greenland{
+    /* background-color: blue; */
+    text-align: right;
+    display: flex;
+    justify-content: right;
+    width: 100%;
+    
+}
+.greenland h1{
+    background-color: #E5F0ED;
+    margin-right: 13%;
+    padding: 15px;
+    border-radius: 10px 10px 0px 0;
+    font-weight: bolder;
+}
+.testmonia{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    background-color: #E5F0ED;
+}
+.testmonia .box{
+    
+}
+.testmonia .box img{
+    width: 100%;
+    height: 300px;
+}
+.socialicons{
+    padding: 30px;
+    width: 100%;
+    
+    align-items: center;
+    text-align: center;
+}
+.icons{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.socialicons h1{
+    font-size: 2.5em;
+   
+}
+.socialicons i{
+    font-size: 4em;
+    
+}
+.footer{
+    width: 100%;
+    height: 150px;
+    background-color: #E5F0ED;
+    justify-content: space-around;
+    display: flex;
+    
+}
+.footer .contact{
+line-height: 30px;
+}
+.footer .contact h3{
+    font-size: 25px;
+    font-weight: 550;
+}
+.footer .logo{
+    align-content: center;
+    color: #4a9c80;
+
+}
+.footer .desc p{
+    font-size: 26px;
+    text-decoration: underline;
+
+
+}
